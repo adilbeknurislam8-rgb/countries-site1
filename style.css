@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+.controls {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  min-width: 150px;
+}
+
+.card {
+  background: white;
+  color: black;
+  width: 320px;
+  max-width: 90%;
+  margin: auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  box-sizing: border-box;
+}
+
+.card img {
+  width: 120px;
+  max-width: 80%;
+  margin-bottom: 10px;
+}
+
+/* ===== МЕДИА-ЗАПРОСЫ ===== */
+@media screen and (max-width: 500px) {
+  h1 {
+    font-size: 1.5em;
+  }
+
+  select {
+    font-size: 14px;
+    padding: 8px;
+    min-width: 120px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .card img {
+    width: 100px;
+  }
+}
