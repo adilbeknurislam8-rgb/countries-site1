@@ -1,34 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Страны мира</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#030403">
+  <title>Ночной сад</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
+  <main class="garden">
+    <canvas id="gardenCanvas"></canvas>
 
-<h1>🌍 Страны мира</h1>
+    <div class="intro">
+      <p class="eyebrow">A little light in the dark</p>
+      <h1>Ночной сад</h1>
+      <p>Нажми в любом месте, чтобы вырастить новый цветок</p>
+    </div>
 
-<div class="controls">
-  <select id="continentSelect">
-    <option value="all">Все континенты</option>
-    <option value="Европа">Европа</option>
-    <option value="Азия">Азия</option>
-    <option value="Африка">Африка</option>
-    <option value="Северная Америка">Северная Америка</option>
-  </select>
+    <button id="restartButton" class="restart" type="button">
+      <span>↻</span>
+      Заново
+    </button>
 
-  <select id="countrySelect">
-    <option value="">Выберите страну</option>
-  </select>
-</div>
+    <div class="ground-glow"></div>
+  </main>
 
-<div class="card" id="countryCard">
-  <p>Выберите страну</p>
-</div>
-
-<script src="script.js"></script>
+  <script src="./script.js"></script>
 </body>
 </html>
